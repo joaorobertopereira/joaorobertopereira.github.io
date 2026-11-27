@@ -105,18 +105,36 @@
 
   <div class="filters-bar">
     <div class="filters" role="group" aria-label="Filtrar projetos">
-      <button class="filter" type="button" data-filter="all" aria-pressed="true">Todos · 9</button>
+      <button class="filter" type="button" data-filter="all" aria-pressed="true">Todos · 10</button>
       <button class="filter" type="button" data-filter="spring" aria-pressed="false">Java &amp; Spring</button>
       <button class="filter" type="button" data-filter="kotlin" aria-pressed="false">Kotlin</button>
       <button class="filter" type="button" data-filter="typescript" aria-pressed="false">TypeScript</button>
       <button class="filter" type="button" data-filter="tools" aria-pressed="false">Ferramentas</button>
     </div>
-    <span class="filters-count mono faint" style="font-size: 12px">9 projetos · atualizado em set/2026</span>
+    <span class="filters-count mono faint" style="font-size: 12px">10 projetos · atualizado em nov/2026</span>
   </div>
 
   <div class="featured">
+    <article class="card" data-tags="spring typescript">
+      <div class="card-top"><span>P-01</span><div><span class="pill">SaaS · Arquitetura</span><span>2026</span></div></div>
+      <h3>ClikAi</h3>
+      <p class="card-stack">Java 25 · Spring Boot 4 · ONNX / pgvector · Next.js 15</p>
+      <p class="card-desc">Marketplace de fotografia de eventos com busca facial por selfie em menos de 1,5 s, pipeline em dupla resolução e split PIX D+0 automatizado com taxas justas.</p>
+      <p class="card-label">Decisões técnicas</p>
+      <ul class="decisions">
+        <li><span class="dot" aria-hidden="true"></span><span>5 repositórios isolados: Spring Modulith + Hexagonal no core financeiro e Ledger SHA-256</span></li>
+        <li><span class="dot" aria-hidden="true"></span><span>Inferência ONNX 512-d própria + índice HNSW no PostgreSQL 17, processando selfies só em RAM (LGPD)</span></li>
+        <li><span class="dot" aria-hidden="true"></span><span>Strategy Pattern para gateways (Pagar.me v5) com split em até 4 pontas sem divergência de centavos</span></li>
+      </ul>
+      <div class="tags"><span>Java 25</span><span>Spring Modulith</span><span>pgvector</span><span>Next.js 15</span><span>GCP</span></div>
+      <div class="card-foot"><div class="card-links">
+        <a class="link-icon" href="https://joaorobertopereira.github.io/clikai-architecture/">Pitch &amp; arquitetura <svg width="14" height="14" aria-hidden="true"><use href="#i-out"/></svg></a>
+        <a class="link-icon muted" href="https://github.com/joaorobertopereira/clikai-architecture">Repositório <svg width="14" height="14" aria-hidden="true"><use href="#i-out"/></svg></a>
+      </div></div>
+    </article>
+
     <article class="card" data-tags="typescript">
-      <div class="card-top"><span>P-01</span><div><span class="pill">Arquitetura</span><span>2026</span></div></div>
+      <div class="card-top"><span>P-02</span><div><span class="pill">Arquitetura</span><span>2026</span></div></div>
       <h3>Dashboard em tempo real</h3>
       <p class="card-stack">Angular 17 · NestJS · Socket.IO</p>
       <p class="card-desc">Painel de processamento em tempo real que não sabe qual protocolo está em uso: WebSocket ou HTTP long polling, trocados de forma transparente.</p>
@@ -134,7 +152,7 @@
     </article>
 
     <article class="card" data-tags="tools spring">
-      <div class="card-top"><span>P-02</span><div><span class="pill">Ferramenta · MIT</span><span>2025</span></div></div>
+      <div class="card-top"><span>P-03</span><div><span class="pill">Ferramenta · MIT</span><span>2025</span></div></div>
       <h3>Spring CLI</h3>
       <p class="card-stack">Python · Spring Boot 3</p>
       <p class="card-desc">Gerador de projetos Spring Boot pela linha de comando: escolhe dependências, monta a estrutura e entrega segurança, Docker e documentação prontos.</p>
@@ -150,29 +168,18 @@
         <a class="link-icon muted" href="https://github.com/joaorobertopereira/spring-cli#readme">README <svg width="14" height="14" aria-hidden="true"><use href="#i-out"/></svg></a>
       </div></div>
     </article>
-
-    <article class="card" data-tags="kotlin spring">
-      <div class="card-top"><span>P-03</span><div><span class="pill">Desafio técnico</span><span>2023</span></div></div>
-      <h3>API GitHub reativa</h3>
-      <p class="card-stack">Kotlin · Spring WebFlux · Coroutines</p>
-      <p class="card-desc">Retorna os repositórios públicos (não-fork) de um usuário do GitHub, com branches e último commit. Cliente HTTP não bloqueante, documentação OpenAPI e deploy automatizado.</p>
-      <p class="card-label">Decisões técnicas</p>
-      <ul class="decisions">
-        <li><span class="dot" aria-hidden="true"></span><span>WebClient não bloqueante com coroutines Kotlin</span></li>
-        <li><span class="dot" aria-hidden="true"></span><span>Testes unitários e de integração com REST Assured</span></li>
-        <li><span class="dot" aria-hidden="true"></span><span>CI no GitHub Actions: imagem Docker, push para o ECR e deploy no ECS</span></li>
-      </ul>
-      <div class="tags"><span>Kotlin</span><span>WebFlux</span><span>Coroutines</span><span>Docker</span><span>AWS ECS</span></div>
-      <div class="card-foot"><div class="card-links">
-        <a class="link-icon" href="https://github.com/joaorobertopereira/api-github">Ver código <svg width="14" height="14" aria-hidden="true"><use href="#i-out"/></svg></a>
-        <a class="link-icon muted" href="https://github.com/joaorobertopereira/api-github#readme">README <svg width="14" height="14" aria-hidden="true"><use href="#i-out"/></svg></a>
-      </div></div>
-    </article>
   </div>
 
   <div class="more">
-    <div class="more-head"><h3>Outros projetos</h3><span class="mono faint" style="font-size: 12px">6 repositórios</span></div>
+    <div class="more-head"><h3>Outros projetos</h3><span class="mono faint" style="font-size: 12px">7 repositórios</span></div>
     <ul class="more-list">
+      <li data-tags="kotlin spring">
+        <span class="more-name">API GitHub reativa <span class="pill">desafio técnico</span></span>
+        <p class="more-desc">Repositórios públicos (não-fork) com branches e último commit via WebClient não bloqueante, REST Assured e deploy automatizado na AWS ECS.</p>
+        <span class="more-stack">Kotlin · Spring WebFlux · Coroutines · AWS ECS</span>
+        <span class="more-year">2023</span>
+        <a class="icon-btn" href="https://github.com/joaorobertopereira/api-github" aria-label="Código da API GitHub reativa no GitHub"><svg width="16" height="16" aria-hidden="true"><use href="#i-out"/></svg></a>
+      </li>
       <li data-tags="kotlin spring tools">
         <span class="more-name">Template Spring Boot <span class="pill">template · MIT</span></span>
         <p class="more-desc">Ponto de partida para APIs REST: módulos por responsabilidade, portas hexagonais, contract-first com OpenAPI e Virtual Threads.</p>
